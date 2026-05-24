@@ -1,2 +1,2 @@
-# Meus-Projetos
-projetos pessoais
+# Primeiro Projeto inicial
+Meu primeiro projeto pratico em Python
