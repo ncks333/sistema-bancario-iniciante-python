@@ -25,8 +25,7 @@ limites_saques = 3
 quantidade_saque = 0
 
 
-
-
+                                                                                                                                                                                                                                                                    
 print("=" * 62)
 print("SISTEMA DO BANCO".center(62))
 print("=" * 62)
