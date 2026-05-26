@@ -25,8 +25,7 @@ limites_saques = 3
 quantidade_saque = 0
 
 
-import os
-os.system("cls")
+
 
 print("=" * 62)
 print("SISTEMA DO BANCO".center(62))
